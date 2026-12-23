@@ -1,0 +1,48 @@
+# =====================================
+# LANGGRAPH - AGENTIC AI REQUIREMENTS
+# =====================================
+
+# LangChain ecosystem
+langchain
+langchain-core
+langchain-community
+langgraph
+langchain-classic
+
+# LLM Providers
+langchain-openai
+langchain-google-genai
+langchain-groq
+langchain-huggingface
+
+# Environment variables
+python-dotenv
+
+# API development
+fastapi
+uvicorn
+
+# Data validation
+pydantic
+
+# HTTP requests
+requests
+httpx
+
+# Data processing
+pandas
+numpy
+
+# Vector databases
+chromadb
+faiss-cpu
+
+# Embeddings
+sentence-transformers
+
+# Document processing
+pypdf
+beautifulsoup4
+streamlit_webrtc
+av
+streamlit_autorefresh
